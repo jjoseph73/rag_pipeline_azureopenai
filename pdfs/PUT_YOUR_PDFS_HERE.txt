@@ -1,0 +1,7 @@
+Place your 2-3 PDF files in this folder before running the notebook.
+
+Examples of suitable documents:
+- Product manuals
+- Technical reports
+- Research papers
+- Policy documents
